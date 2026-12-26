@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**161** solved · 134 problems · 9 labs · 18 math
+**162** solved · 134 problems · 9 labs · 18 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -183,6 +183,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-09-29 | [solution](math/0118-interpolation-and-double-descent) |
 | [Matrix Completion and Missing Values](https://www.deep-ml.com/math-problems/122) | hard | 2026-10-02 | [solution](math/0122-matrix-completion-and-missing-values) |
 | [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-09-25 | [solution](math/0029-probabilistic-models) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-26 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 
 ---
 

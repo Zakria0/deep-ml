@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-12T22:07:34.278Z",
+  "generated_at": "2026-12-26T09:11:44.873Z",
   "items": {
     "math:43": {
       "kind": "math",
@@ -2057,6 +2057,19 @@
       "path": "math/0219-gradient-bandits-as-stochastic-gradient-ascent",
       "first_solved_at": "2026-10-12T22:07:33.449Z",
       "last_pushed_at": "2026-10-12T22:07:33.449Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-26T09:11:44.012Z",
+      "last_pushed_at": "2026-12-26T09:11:44.012Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
